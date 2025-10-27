@@ -1,0 +1,16 @@
+.row1{
+    height: 200px;
+    background-color: blue;
+}
+
+.utllogo{
+    height: 40px;
+        max-width:10px;
+
+}
+
+nav ul{
+    justify-content: center;
+    display: flex;
+    width: 100%;
+}
